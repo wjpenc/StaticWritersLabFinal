@@ -1,0 +1,8 @@
+{
+  "name": "writers-lab",
+  "private": true,
+  "description": "Writers Lab: anonymous, teacher-supervised peer review for student writing (NEHS, Hamilton Southeastern).",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  }
+}

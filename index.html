@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Writers Lab</title>
+  <meta name="description" content="Writers Lab: anonymous, teacher-supervised peer feedback on student writing.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="icon" type="image/png" href="assets/nehs-logo.png">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div id="app"></div>
+  <div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
+
+  <noscript>
+    <div style="max-width:700px;margin:60px auto;padding:0 24px;font-family:system-ui,sans-serif">
+      <h1>JavaScript is required</h1>
+      <p>Writers Lab needs JavaScript turned on in your browser.</p>
+    </div>
+  </noscript>
+
+  <!-- Libraries for reading and cleaning uploaded files (pdf.js loads itself when first needed) -->
+  <script src="vendor/jszip.min.js"></script>
+  <script src="vendor/pdf-lib.min.js"></script>
+
+  <!-- Shared rules, then the engine that stores the data and carries out every action -->
+  <script src="js/util.js"></script>
+  <script src="js/rules.js"></script>
+  <script src="js/screening.js"></script>
+  <script src="js/data/sample-data.js"></script>
+  <script src="js/engine/db.js"></script>
+  <script src="js/engine/events.js"></script>
+  <script src="js/engine/files.js"></script>
+  <script src="js/engine/actions.js"></script>
+  <script src="js/engine/snapshot.js"></script>
+
+  <!-- The pages -->
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/views/work.js"></script>
+  <script src="js/views/submit.js"></script>
+  <script src="js/views/mywork.js"></script>
+  <script src="js/views/queue.js"></script>
+  <script src="js/views/applications.js"></script>
+  <script src="js/views/reports.js"></script>
+  <script src="js/views/accounts.js"></script>
+  <script src="js/views/audit.js"></script>
+  <script src="js/views/analytics.js"></script>
+  <script src="js/views/settings.js"></script>
+  <script src="js/views/misc.js"></script>
+  <script src="js/views/shelf.js"></script>
+  <script src="js/views/picker.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
