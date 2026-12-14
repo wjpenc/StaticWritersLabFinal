@@ -1,6 +1,6 @@
 # StaticWritersLabFinal
 
-- **Access the static website here -->  ** https://wjpenc.github.io/StaticWritersLabFinal/
+**Access the static website here -->** https://wjpenc.github.io/StaticWritersLabFinal/
 
 For high school students who want truly helpful feedback on their writing but usually only receive short bits from a teacher when something is graded and who are nervous about sharing drafts with classmates, Writer’s Lab is a teacher-supervised peer-review website that lets them post work anonymously and get specific, meaningful help from approved student reviewers. 
 
